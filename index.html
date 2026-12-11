@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overclock-JCP | Servicio Técnico e Insumos Informáticos</title>
+    <title>Overclock JCP | Servicio técnico e informática en José C. Paz</title>
+    <meta name="description" content="Reparación de PCs, notebooks, celulares, tablets y electrónica, y venta de insumos informáticos en José C. Paz. Presupuesto por WhatsApp.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon_64.png">
+    <link rel="apple-touch-icon" href="favicon_180.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ComputerStore","name":"Overclock JCP","description":"Servicio técnico e informática: reparación de PCs, notebooks, celulares, tablets y electrónica, y venta de insumos informáticos.","telephone":"+5491135695978","email":"ventas@overclockjcp.com.ar","address":{"@type":"PostalAddress","streetAddress":"Platón 5623","addressLocality":"José C. Paz","addressRegion":"Buenos Aires","postalCode":"B1665","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}]}
+    </script>
+
     
     <!-- Iconos de FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -42,11 +53,11 @@
             z-index: 1000;
             border-bottom: 1px solid #334155;
         }
-        nav .logo {
-            font-size: 1.4rem;
-            font-weight: bold;
-            color: var(--primary);
-        }
+        /* Marca: llama + nombre */
+        .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+        .brand img { height: 44px; width: auto; display: block; }
+        .brand-name { font-family: 'Exo 2', 'Arial Black', Arial, sans-serif; font-style: italic; font-weight: 800; font-size: 1.45rem; line-height: 1; color: #f2f2f2; white-space: nowrap; }
+        .brand-name b { color: #ff4b57; font-weight: 800; }
         nav ul {
             display: flex;
             list-style: none;
@@ -205,11 +216,10 @@
 
     <!-- Menú de Navegación -->
     <nav>
-        <div class="logo">
-            <a href="index.html" style="text-decoration: none;">
-                <img src="over.png" alt="Overclock-JCP Informática y Tecnología" style="height: 70px; vertical-align: middle;">
-            </a>
-        </div>
+        <a href="index.html" class="brand" aria-label="Overclock JCP · Inicio">
+            <img src="marca_simple_oscuro.svg" alt="">
+            <span class="brand-name">OVERCLOCK <b>JCP</b></span>
+        </a>
         <ul>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="index.html#servicios">Servicios</a></li>
@@ -220,8 +230,8 @@
 
     <!-- Inicio / Header con Imagen de Fondo -->
     <header id="inicio">
-        <h1>Servicio Técnico <span>Overclock-JCP</span></h1>
-        <p>Soluciones profesionales en reparación de PCs, notebooks, tablets, celulares y venta de insumos informáticos en José C. Paz.</p>
+        <h1>Servicio técnico <span>e informática</span></h1>
+        <p>Soluciones profesionales en reparación de PCs, notebooks, tablets, celulares y TVs, y venta de insumos informáticos en José C. Paz.</p>
         <a href="#contacto-seccion" class="btn">Pedir Presupuesto</a>
     </header>
 
@@ -244,9 +254,9 @@
                 </div>
             </div>
             <div class="card">
-                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop" alt="Electrónica y Consolas" class="card-img">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop" alt="Electrónica, TVs y Consolas" class="card-img">
                 <div class="card-content">
-                    <h3>Electrónica y Consolas</h3>
+                    <h3>Electrónica, TVs y Consolas</h3>
                     <p>Diagnóstico avanzado en placa, reparación de fuentes de alimentación, mantenimiento preventivo y optimización integral.</p>
                 </div>
             </div>
@@ -284,9 +294,9 @@
     <!-- Sección de Contacto WhatsApp -->
     <div class="container" id="contacto-seccion">
         <div class="contact-box">
-            <h2>¿Necesitas reparar tu equipo o cotizar un insumo?</h2>
-            <p style="color: var(--text-muted); margin-bottom: 1rem;">Escríbenos directamente por WhatsApp y te responderemos a la brevedad con presupuesto estimado.</p>
-            <a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20técnico%20en%20Overclock-JCP" class="btn-whatsapp" target="_blank">
+            <h2>¿Necesitás reparar tu equipo o cotizar un insumo?</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">Escribinos directamente por WhatsApp y te respondemos a la brevedad con un presupuesto estimado.</p>
+            <a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" class="btn-whatsapp" target="_blank">
                 <i class="fa-brands fa-whatsapp" style="font-size: 1.4rem;"></i> Hablar por WhatsApp
             </a>
         </div>
@@ -303,7 +313,7 @@
                 <h3 style="color: #38bdf8; margin-bottom: 12px; font-size: 1.3rem;">Ubicación del Taller</h3>
                 <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.9834705283974!2d-58.76683562353392!3d-34.528646753538716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc978a46bfde69%3A0xd1f85c22ac079fc!2sHUC%2C%20Plat%C3%B3n%205623%2C%20B1665%20Jos%C3%A9%20C.%20Paz%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1787623593283!5m2!1ses!2sar" 
+                        src="https://www.google.com/maps?q=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Provincia+de+Buenos+Aires&output=embed" 
                         width="100%" 
                         height="200" 
                         style="border:0; display:block;" 
@@ -312,6 +322,7 @@
                         referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Buenos+Aires" target="_blank" rel="noopener" style="display:inline-block; margin-top:10px; color:#38bdf8; text-decoration:none; font-size:0.95rem;"><i class="fas fa-location-arrow" style="margin-right:8px;"></i>Cómo llegar</a>
             </div>
 
             <!-- Columna 2: Datos de Contacto, Horarios y Redes -->
@@ -333,9 +344,7 @@
                 <div style="margin-top: 20px; border-top: 1px solid #1e293b; padding-top: 15px;">
                     <p style="margin-bottom: 10px; font-size: 0.9rem; color: #94a3b8; font-weight: 600;">Seguinos en:</p>
                     <div style="display: flex; gap: 10px;">
-                        <a href="https://instagram.com/tu-usuario" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
+                        <!-- Instagram: agregar acá el enlace real cuando exista el usuario -->
                         <a href="https://facebook.com/overjcp" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="Facebook">
                             <i class="fab fa-facebook-f"></i>
                         </a>

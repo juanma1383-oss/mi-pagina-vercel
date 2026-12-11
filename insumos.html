@@ -8,7 +8,14 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Insumos y Accesorios - Overclock-JCP</title>
+    <title>Insumos y accesorios | Overclock JCP</title>
+    <meta name="description" content="Catálogo de insumos y accesorios informáticos disponibles en Overclock JCP, José C. Paz. Consultá stock por WhatsApp.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon_64.png">
+    <link rel="apple-touch-icon" href="favicon_180.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&display=swap" rel="stylesheet">
 
     
 
@@ -86,13 +93,11 @@
 
         }
 
-        nav .logo img {
-
-            height: 40px; /* Un poquito más compacto para celulares */
-
-            vertical-align: middle;
-
-        }
+        /* Marca: llama + nombre */
+        .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+        .brand img { height: 40px; width: auto; display: block; }
+        .brand-name { font-family: 'Exo 2', 'Arial Black', Arial, sans-serif; font-style: italic; font-weight: 800; font-size: 1.45rem; line-height: 1; color: #f2f2f2; white-space: nowrap; }
+        .brand-name b { color: #ff4b57; font-weight: 800; }
 
         nav ul {
 
@@ -392,8 +397,6 @@
 
         @media (max-width: 768px) {
 
-            nav ul { display: none; }
-
             .catalog-header h1 { font-size: 2rem; }
 
         }
@@ -409,29 +412,16 @@
     <!-- Menú de Navegación -->
 
     <nav>
-
-        <div class="logo">
-
-            <a href="index.html" style="text-decoration: none;">
-
-                <img src="over.png" alt="Overclock-JCP Informática y Tecnología" style="height: 70px; vertical-align: middle;">
-
-            </a>
-
-        </div>
-
+        <a href="index.html" class="brand" aria-label="Overclock JCP · Inicio">
+            <img src="marca_simple_oscuro.svg" alt="">
+            <span class="brand-name">OVERCLOCK <b>JCP</b></span>
+        </a>
         <ul>
-
             <li><a href="index.html">Inicio</a></li>
-
             <li><a href="index.html#servicios">Servicios</a></li>
-
             <li><a href="insumos.html" class="active">Insumos</a></li>
-
             <li><a href="index.html#contacto-seccion">Contacto</a></li>
-
         </ul>
-
     </nav>
 
 
@@ -462,15 +452,15 @@
 
             <div class="filter-buttons" style="display: flex; justify-content: center; gap: 10px; margin-top: 1.5rem; flex-wrap: wrap;">
 
-                <button class="filter-btn active" onclick="filtrarProductos('todos')" style="background: var(--primary); border: none; color: var(--bg-dark); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Todos</button>
+                <button class="filter-btn active" onclick=\"filtrarProductos('todos', this)\" style="background: var(--primary); border: none; color: var(--bg-dark); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Todos</button>
 
-                <button class="filter-btn" onclick="filtrarProductos('Almacenamiento')" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Almacenamiento</button>
+                <button class="filter-btn" onclick=\"filtrarProductos('Almacenamiento', this)\" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Almacenamiento</button>
 
-                <button class="filter-btn" onclick="filtrarProductos('Cargadores')" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Cargadores</button>
+                <button class="filter-btn" onclick=\"filtrarProductos('Cargadores', this)\" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Cargadores</button>
 
-                <button class="filter-btn" onclick="filtrarProductos('Periféricos')" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Periféricos</button>
+                <button class="filter-btn" onclick=\"filtrarProductos('Periféricos', this)\" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Periféricos</button>
 
-                <button class="filter-btn" onclick="filtrarProductos('Conectividad')" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Conectividad</button>
+                <button class="filter-btn" onclick=\"filtrarProductos('Conectividad', this)\" style="background: var(--bg-card); border: 1px solid #334155; color: var(--text-main); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; cursor: pointer; transition: 0.2s;">Conectividad</button>
 
             </div>
 
@@ -508,7 +498,7 @@
 
                     <iframe 
 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.9834705283974!2d-58.76683562353392!3d-34.528646753538716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc978a46bfde69%3A0xd1f85c22ac079fc!2sHUC%2C%20Plat%C3%B3n%205623%2C%20B1665%20Jos%C3%A9%20C.%20Paz%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1787623593283!5m2!1ses!2sar" 
+                        src="https://www.google.com/maps?q=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Provincia+de+Buenos+Aires&output=embed" 
 
                         width="100%" 
 
@@ -567,12 +557,7 @@
                     <p style="margin-bottom: 10px; font-size: 0.9rem; color: #94a3b8; font-weight: 600;">Seguinos en:</p>
 
                     <div style="display: flex; gap: 10px;">
-
-                        <a href="https://instagram.com/tu-usuario" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="Instagram">
-
-                            <i class="fab fa-instagram"></i>
-
-                        </a>
+                        <!-- Instagram: agregar acá el enlace real cuando exista el usuario -->
 
                         <a href="https://facebook.com/overjcp" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="Facebook">
 
@@ -649,178 +634,88 @@
     <!-- SCRIPT PARA CARGAR LOS PRODUCTOS DESDE EL JSON -->
 
     <script>
+        let todosLosProductos = [];
+        let categoriaActiva = 'todos';
+        const WHATSAPP = '5491135695978';
 
-        let todosLosProductos = []; // Guardamos los productos acá globalmente
-
-
+        function esc(txt) {
+            return String(txt == null ? '' : txt).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        }
 
         document.addEventListener("DOMContentLoaded", () => {
-
             const gridContainer = document.getElementById("productos-grid");
-
-
-
-            // Leemos el archivo productos.json
-
             fetch("productos.json")
-
                 .then(response => response.json())
-
                 .then(productos => {
-
-                    todosLosProductos = productos; // Los guardamos en la variable
-
-                    mostrarProductos(todosLosProductos); // Los mostramos todos al entrar
-
+                    todosLosProductos = productos;
+                    aplicarFiltros();
                 })
-
                 .catch(error => {
-
                     console.error("Error al cargar los productos:", error);
-
                     gridContainer.innerHTML = "<p style='grid-column: 1/-1; text-align: center; color: #94a3b8;'>No se pudieron cargar los productos en este momento.</p>";
-
                 });
-
         });
 
-
-
-        // Función para dibujar las tarjetas en la pantalla
-
+        // Dibuja las tarjetas de productos
         function mostrarProductos(arrayProductos) {
-
             const gridContainer = document.getElementById("productos-grid");
-
-            gridContainer.innerHTML = ""; // Limpiamos el contenedor
-
-
+            gridContainer.innerHTML = "";
 
             if (arrayProductos.length === 0) {
-
-                gridContainer.innerHTML = "<p style='grid-column: 1/-1; text-align: center; color: #94a3b8;'>No hay productos en esta categoría por el momento.</p>";
-
+                gridContainer.innerHTML = "<p style='grid-column: 1/-1; text-align: center; color: #94a3b8;'>No hay productos para mostrar con ese filtro.</p>";
                 return;
-
             }
-
-
 
             arrayProductos.forEach(prod => {
-
                 const card = document.createElement("div");
-
                 card.className = "card";
-
-
-
+                // El mensaje de WhatsApp se arma acá, así queda bien codificado aunque el título tenga símbolos
+                const mensaje = encodeURIComponent("Hola, me interesa consultar precio y stock de " + prod.titulo);
                 card.innerHTML = `
-
-                    <img src="${prod.imagen}" alt="${prod.titulo}" class="card-img">
-
+                    <img src="${esc(prod.imagen)}" alt="${esc(prod.titulo)}" class="card-img" loading="lazy" onerror="this.onerror=null; this.style.visibility='hidden';">
                     <div class="card-content">
-
-                        <span class="product-tag">${prod.categoria}</span>
-
-                        <h3>${prod.titulo}</h3>
-
+                        <span class="product-tag">${esc(prod.categoria)}</span>
+                        <h3>${esc(prod.titulo)}</h3>
                         <p>${prod.descripcion}</p>
-
                         <div class="card-footer">
-
-                            <a href="https://wa.me/5491135695978?text=${prod.mensajeWpp}" class="btn-consultar" target="_blank">
-
+                            <a href="https://wa.me/${WHATSAPP}?text=${mensaje}" class="btn-consultar" target="_blank" rel="noopener">
                                 <i class="fab fa-whatsapp"></i> Consultar stock
-
                             </a>
-
                         </div>
-
                     </div>
-
                 `;
-
-
-
                 gridContainer.appendChild(card);
-
             });
-
         }
 
-     // Función de búsqueda en tiempo real
-        function filtrarPorBusqueda() {
-            const textoBuscado = document.getElementById("buscador").value.toLowerCase().trim();
-
-            // Filtramos el array global basándonos en el título o la descripción
+        // Combina la categoría elegida con lo que se escribió en el buscador
+        function aplicarFiltros() {
+            const texto = document.getElementById("buscador").value.toLowerCase().trim();
             const resultados = todosLosProductos.filter(prod => {
-                const titulo = prod.titulo.toLowerCase();
-                const descripcion = prod.descripcion.toLowerCase();
-                return titulo.includes(textoBuscado) || descripcion.includes(textoBuscado);
+                const coincideCategoria = categoriaActiva === 'todos' || prod.categoria === categoriaActiva;
+                const coincideTexto = !texto || prod.titulo.toLowerCase().includes(texto) || prod.descripcion.toLowerCase().includes(texto);
+                return coincideCategoria && coincideTexto;
             });
-
-            // Reseteamos visualmente los botones de categoría para que no queden "trabados" en activo
-            const botones = document.querySelectorAll('.filter-btn');
-            botones.forEach((btn, index) => {
-                if (index === 0) {
-                    btn.style.background = "var(--primary)";
-                    btn.style.color = "var(--bg-dark)";
-                } else {
-                    btn.style.background = "var(--bg-card)";
-                    btn.style.color = "var(--text-main)";
-                    btn.style.borderColor = "#334155";
-                }
-            });
-
-        // Función que filtra los productos al hacer clic en los botones
-
-        function filtrarProductos(categoriaSeleccionada) {
-
-            // Actualizamos los estilos visuales de los botones activos
-
-            const botones = document.querySelectorAll('.filter-btn');
-
-            botones.forEach(btn => {
-
-                btn.style.background = "var(--bg-card)";
-
-                btn.style.color = "var(--text-main)";
-
-                btn.style.borderColor = "#334155";
-
-            });
-
-
-
-            // Pintamos el botón presionado
-
-            event.target.style.background = "var(--primary)";
-
-            event.target.style.color = "var(--bg-dark)";
-
-
-
-            if (categoriaSeleccionada === 'todos') {
-
-                mostrarProductos(todosLosProductos);
-
-            } else {
-
-                const filtrados = todosLosProductos.filter(prod => prod.categoria === categoriaSeleccionada);
-
-                mostrarProductos(filtrados);
-
-            }
-
-        }
-
-   
-
-            // Mostramos los productos que coincidan con la búsqueda
             mostrarProductos(resultados);
         }
 
-        
+        function filtrarPorBusqueda() {
+            aplicarFiltros();
+        }
+
+        function filtrarProductos(categoriaSeleccionada, boton) {
+            categoriaActiva = categoriaSeleccionada;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.style.background = "var(--bg-card)";
+                btn.style.color = "var(--text-main)";
+                btn.style.borderColor = "#334155";
+            });
+            if (boton) {
+                boton.style.background = "var(--primary)";
+                boton.style.color = "var(--bg-dark)";
+            }
+            aplicarFiltros();
+        }
     </script>
 
 
