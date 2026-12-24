@@ -4,382 +4,396 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Overclock JCP | Servicio técnico e informática en José C. Paz</title>
-    <meta name="description" content="Reparación de PCs, notebooks, celulares, tablets y electrónica, y venta de insumos informáticos en José C. Paz. Presupuesto por WhatsApp.">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="description" content="Reparación de PCs, notebooks, celulares, tablets, TVs y electrónica, y venta de insumos informáticos en José C. Paz. Presupuesto por WhatsApp.">
+    <meta name="theme-color" content="#0b1220">
+    <link rel="canonical" href="https://overclockjcp.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Overclock JCP | Servicio técnico e informática en José C. Paz">
+    <meta property="og:description" content="Reparación de PCs, notebooks, celulares, tablets, TVs y electrónica. Insumos informáticos. Presupuesto por WhatsApp.">
+    <meta property="og:url" content="https://overclockjcp.vercel.app/">
+    <meta property="og:locale" content="es_AR">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="icon" type="image/png" sizes="64x64" href="favicon_64.png">
     <link rel="apple-touch-icon" href="favicon_180.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&display=swap" rel="stylesheet">
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"ComputerStore","name":"Overclock JCP","description":"Servicio técnico e informática: reparación de PCs, notebooks, celulares, tablets y electrónica, y venta de insumos informáticos.","telephone":"+5491135695978","email":"ventas@overclockjcp.com.ar","address":{"@type":"PostalAddress","streetAddress":"Platón 5623","addressLocality":"José C. Paz","addressRegion":"Buenos Aires","postalCode":"B1665","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}]}
+    {"@context":"https://schema.org","@type":"ComputerStore","name":"Overclock JCP","description":"Servicio técnico e informática: reparación de PCs, notebooks, celulares, tablets, TVs y electrónica, y venta de insumos informáticos.","url":"https://overclockjcp.vercel.app/","telephone":"+5491135695978","email":"ventas@overclockjcp.com.ar","address":{"@type":"PostalAddress","streetAddress":"Platón 5623","addressLocality":"José C. Paz","addressRegion":"Buenos Aires","postalCode":"B1665","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}]}
     </script>
-
-    
-    <!-- Iconos de FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --primary: #38bdf8;
-            --accent: #22c55e;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
+            --bg: #0b1220;
+            --bg-soft: #0f1829;
+            --card: #131d33;
+            --line: #1f2c49;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --red: #ff4b57;
+            --red-dark: #e23a46;
+            --wa: #22c55e;
+            --wa-dark: #16a34a;
+            --radius: 14px;
         }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            scroll-behavior: smooth;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 84px; }
         body {
-            background-color: var(--bg-dark);
-            color: var(--text-main);
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
         }
-        /* Navbar */
+        a { color: inherit; }
+        .icon { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+        .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+
+        /* Barra superior */
         nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(15, 23, 42, 0.95);
-            backdrop-filter: blur(5px);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 2rem;
-            z-index: 1000;
-            border-bottom: 1px solid #334155;
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(11, 18, 32, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--line);
         }
-        /* Marca: llama + nombre */
-        .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
-        .brand img { height: 44px; width: auto; display: block; }
-        .brand .brand-logo { height: 56px; width: auto; max-width: 62vw; object-fit: contain; }
-        .brand-name { font-family: 'Exo 2', 'Arial Black', Arial, sans-serif; font-style: italic; font-weight: 800; font-size: 1.45rem; line-height: 1; color: #f2f2f2; white-space: nowrap; }
-        .brand-name b { color: #ff4b57; font-weight: 800; }
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 1.5rem;
-        }
-        nav ul li a {
-            color: var(--text-muted);
-            text-decoration: none;
-            transition: color 0.2s;
-            font-size: 0.95rem;
-        }
-        nav ul li a:hover {
-            color: var(--primary);
-        }
+        .nav-in { max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+        .brand { display: inline-flex; align-items: center; text-decoration: none; }
+        .brand-logo { height: 52px; width: auto; max-width: 62vw; object-fit: contain; display: block; }
+        .nav-links { display: flex; align-items: center; gap: 1.6rem; list-style: none; }
+        .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; transition: color .2s; white-space: nowrap; }
+        .nav-links a:hover { color: var(--text); }
 
-        /* Hero Header */
-        header {
-            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop') center/cover;
-            padding: 10rem 1rem 6rem 1rem;
-            text-align: center;
-        }
-        header h1 {
-            font-size: 2.8rem;
-            margin-bottom: 1rem;
-            color: var(--text-main);
-        }
-        header h1 span {
-            color: var(--primary);
-        }
-        header p {
-            color: var(--text-muted);
-            font-size: 1.2rem;
-            max-width: 650px;
-            margin: 0 auto 2rem auto;
-        }
+        /* Botones */
         .btn {
-            display: inline-block;
-            background-color: var(--primary);
-            color: var(--bg-dark);
-            padding: 0.75rem 1.75rem;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: opacity 0.2s;
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+            padding: 0.8rem 1.6rem; border-radius: 10px; font-weight: 700; font-size: 1rem;
+            text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+            transition: transform .15s, background .2s, border-color .2s;
         }
-        .btn:hover {
-            opacity: 0.9;
-        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-wa { background: var(--wa); color: #fff; }
+        .btn-wa:hover { background: var(--wa-dark); }
+        .btn-red { background: var(--red); color: #fff; }
+        .btn-red:hover { background: var(--red-dark); }
+        .btn-ghost { border-color: #334564; color: var(--text); background: transparent; }
+        .btn-ghost:hover { border-color: var(--red); }
+        .btn-sm { padding: 0.5rem 1.1rem; font-size: 0.9rem; border-radius: 8px; }
 
-        /* Contenedor Principal */
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 4rem 1.5rem;
-        }
-        section h2 {
+        /* Inicio */
+        .hero {
+            padding: 9.5rem 0 5rem;
             text-align: center;
-            margin-bottom: 3rem;
-            font-size: 2.2rem;
-            color: var(--text-main);
+            background:
+                radial-gradient(60rem 28rem at 50% -8%, rgba(255, 75, 87, 0.20), transparent 70%),
+                radial-gradient(40rem 20rem at 85% 30%, rgba(56, 189, 248, 0.07), transparent 70%);
         }
-        section h2 span {
-            color: var(--primary);
-        }
+        .hero h1 { font-size: clamp(2.1rem, 5.2vw, 3.6rem); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
+        .hero h1 span { color: var(--red); }
+        .hero p.lead { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 680px; margin: 0 auto 2rem; }
+        .hero-actions { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; }
+        .chips { display: flex; gap: 0.7rem; justify-content: center; flex-wrap: wrap; margin-top: 2.4rem; }
+        .chip { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(19, 29, 51, 0.8); border: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; padding: 0.45rem 0.95rem; border-radius: 999px; }
+        .chip .icon { color: var(--red); width: 1.05em; height: 1.05em; }
 
-        /* Grid de Tarjetas con Imágenes */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-        .card {
-            background: var(--bg-card);
-            border-radius: 10px;
-            border: 1px solid #334155;
-            overflow: hidden;
-            transition: transform 0.2s, border-color 0.2s;
-            display: flex;
-            flex-direction: column;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            border-color: var(--primary);
-        }
-        .card-img {
-            height: 180px;
-            width: 100%;
-            object-fit: cover;
-            border-bottom: 1px solid #334155;
-        }
-        .card-content {
-            padding: 1.5rem;
-            display: flex;
-            flex-direction: column;
-            flex-grow: 1;
-        }
-        .card-content h3 {
-            margin-bottom: 0.75rem;
-            font-size: 1.3rem;
-            color: var(--text-main);
-        }
-        .card-content p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            flex-grow: 1;
-        }
+        /* Secciones */
+        section { padding: 4.5rem 0; }
+        .section-head { text-align: center; margin-bottom: 2.8rem; }
+        .section-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); letter-spacing: -0.01em; }
+        .section-head h2 span { color: var(--red); }
+        .section-head p { color: var(--muted); margin-top: 0.6rem; }
+        .alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
-        /* Sección de Contacto WhatsApp */
-        .contact-box {
-            background: var(--bg-card);
-            border: 1px solid #334155;
-            text-align: center;
-            padding: 3rem 2rem;
-            border-radius: 12px;
-        }
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background-color: var(--accent);
-            color: white;
-            padding: 0.85rem 2rem;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.1rem;
-            margin-top: 1.5rem;
-            transition: opacity 0.2s;
-        }
-        .btn-whatsapp:hover {
-            opacity: 0.9;
-        }
+        /* Servicios */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.4rem; }
+        .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; transition: transform .2s, border-color .2s; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(255, 75, 87, 0.55); }
+        .card-icon { width: 54px; height: 54px; border-radius: 12px; background: rgba(255, 75, 87, 0.12); color: var(--red); display: flex; align-items: center; justify-content: center; margin-bottom: 1.1rem; }
+        .card-icon .icon { width: 28px; height: 28px; }
+        .card h3 { font-size: 1.2rem; margin-bottom: 0.9rem; }
+        .ticks { list-style: none; display: grid; gap: 0.5rem; }
+        .ticks li { display: flex; gap: 0.6rem; color: var(--muted); font-size: 0.95rem; }
+        .ticks .icon { color: var(--wa); width: 1.1em; height: 1.1em; margin-top: 0.28em; }
 
-        /* Responsivo para móviles */
-        @media (max-width: 768px) {
-            nav {
-                padding: 0.6rem 1rem;
-                flex-direction: column;
-                gap: 8px;
-            }
-            nav ul {
-                display: flex !important;
-                width: 100%;
-                overflow-x: auto;
-                justify-content: center;
-                gap: 1.2rem;
-                padding-bottom: 4px;
-            }
-            nav ul::-webkit-scrollbar {
-                display: none;
-            }
+        /* Catálogo */
+        .catalog {
+            display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center;
+            background: linear-gradient(135deg, #16223d 0%, #111a30 100%);
+            border: 1px solid var(--line); border-radius: 18px; padding: 2.6rem;
+        }
+        .catalog h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 0.8rem; }
+        .catalog h2 span { color: var(--red); }
+        .catalog p { color: var(--muted); margin-bottom: 1.6rem; }
+        .cat-list { display: grid; gap: 0.8rem; }
+        .cat-item { display: flex; gap: 0.9rem; align-items: center; background: rgba(11, 18, 32, 0.6); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.1rem; }
+        .cat-item .icon { color: var(--red); width: 1.6em; height: 1.6em; }
+        .cat-item b { display: block; font-size: 0.98rem; }
+        .cat-item small { color: var(--muted); font-size: 0.85rem; }
+
+        /* Cómo trabajamos */
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; counter-reset: paso; }
+        .step { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem 1.6rem; }
+        .step::before { counter-increment: paso; content: counter(paso); display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 800; margin-bottom: 1rem; }
+        .step h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+        .step p { color: var(--muted); font-size: 0.95rem; }
+
+        /* Opiniones */
+        .reviews { min-height: 120px; }
+
+        /* Contacto */
+        .cta-box { text-align: center; background: linear-gradient(135deg, #16223d 0%, #111a30 100%); border: 1px solid var(--line); border-radius: 18px; padding: 3.2rem 1.6rem; }
+        .cta-box h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin-bottom: 0.7rem; }
+        .cta-box p { color: var(--muted); max-width: 560px; margin: 0 auto 1.8rem; }
+
+        /* Pie */
+        footer { background: #080d18; border-top: 1px solid var(--line); padding: 3.2rem 0 1.6rem; }
+        .foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 2.4rem; align-items: start; }
+        footer h3 { color: var(--text); font-size: 1.05rem; margin-bottom: 1rem; }
+        .map { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+        .map iframe { border: 0; display: block; width: 100%; height: 210px; }
+        .link-way { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 0.8rem; color: var(--red); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+        .info { list-style: none; display: grid; gap: 0.8rem; font-size: 0.95rem; }
+        .info li { display: flex; gap: 0.75rem; align-items: flex-start; }
+        .info .icon { color: var(--red); margin-top: 0.2em; }
+        .info a { text-decoration: none; }
+        .info a:hover { text-decoration: underline; }
+        .info small { color: var(--muted); display: block; font-size: 0.85rem; }
+        .social { display: flex; gap: 0.6rem; margin-top: 1.3rem; }
+        .social a { width: 40px; height: 40px; border-radius: 50%; background: var(--card); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; transition: border-color .2s, color .2s; }
+        .social a:hover { border-color: var(--red); color: var(--red); }
+        .pay { list-style: none; display: grid; gap: 0.8rem; }
+        .pay li { display: flex; align-items: center; gap: 0.75rem; font-size: 0.95rem; }
+        .pay .icon { color: var(--red); width: 1.4em; height: 1.4em; }
+        .copy { text-align: center; margin-top: 2.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+
+        /* Botón flotante de WhatsApp */
+        .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 900; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45); transition: transform .2s, background .2s; }
+        .wa-float:hover { transform: scale(1.08); background: var(--wa-dark); }
+        .wa-float .icon { width: 28px; height: 28px; }
+
+        /* Celulares y pantallas chicas */
+        @media (max-width: 820px) {
+            .catalog { grid-template-columns: 1fr; padding: 1.8rem; }
+        }
+        @media (max-width: 720px) {
+            .nav-in { flex-wrap: wrap; justify-content: center; gap: 0.3rem 1rem; padding: 0.55rem 1rem; }
+            .brand-logo { height: 46px; }
+            .nav-links { width: 100%; justify-content: center; gap: 1rem; overflow-x: auto; }
+            .nav-links a { font-size: 0.9rem; }
+            .nav-cta { display: none; }
+            .hero { padding: 9rem 0 3.5rem; }
+            section { padding: 3.2rem 0; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .btn, .card, .wa-float { transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Menú de Navegación -->
+    <!-- Íconos (se reutilizan en toda la página) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-laptop" viewBox="0 0 24 24"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+            <symbol id="i-tv" viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></symbol>
+            <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+            <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+            <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+            <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+            <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+            <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+            <symbol id="i-nav" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+            <symbol id="i-cash" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+            <symbol id="i-swap" viewBox="0 0 24 24"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></symbol>
+            <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+            <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+        </defs>
+    </svg>
+
+    <!-- Menú de navegación -->
     <nav>
-        <a href="index.html" class="brand" aria-label="Overclock JCP · Inicio">
-            <img src="logo_horizontal_claro.png" alt="Overclock JCP · Servicio técnico e informática" class="brand-logo" width="700" height="165">
-        </a>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="index.html#servicios">Servicios</a></li>
-            <li><a href="insumos.html">Insumos</a></li>
-            <li><a href="index.html#contacto-seccion">Contacto</a></li>
-        </ul>
+        <div class="nav-in">
+            <a href="#inicio" class="brand" aria-label="Overclock JCP · Inicio">
+                <img src="logo_horizontal_claro.png" alt="Overclock JCP · Servicio técnico e informática" class="brand-logo" width="700" height="161">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+                <li><a href="https://catalogo.overclockjcp.com.ar/" target="_blank" rel="noopener">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li class="nav-cta"><a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" target="_blank" rel="noopener" class="btn btn-wa btn-sm" style="color:#fff"><svg class="icon"><use href="#i-chat"/></svg> WhatsApp</a></li>
+            </ul>
+        </div>
     </nav>
 
-    <!-- Inicio / Header con Imagen de Fondo -->
-    <header id="inicio">
-        <h1>Servicio técnico <span>e informática</span></h1>
-        <p>Soluciones profesionales en reparación de PCs, notebooks, tablets, celulares y TVs, y venta de insumos informáticos en José C. Paz.</p>
-        <a href="#contacto-seccion" class="btn">Pedir Presupuesto</a>
+    <main>
+    <!-- Inicio -->
+    <header class="hero" id="inicio">
+        <div class="wrap">
+            <h1>Servicio técnico <span>e informática</span> en José C. Paz</h1>
+            <p class="lead">Reparamos PCs, notebooks, celulares, tablets, TVs y electrónica, y vendemos insumos informáticos. Contanos qué le pasa a tu equipo y te pasamos un presupuesto por WhatsApp.</p>
+            <div class="hero-actions">
+                <a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" class="btn btn-wa" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Pedir presupuesto</a>
+                <a href="https://catalogo.overclockjcp.com.ar/" class="btn btn-ghost" target="_blank" rel="noopener">Ver catálogo <svg class="icon"><use href="#i-out"/></svg></a>
+            </div>
+            <div class="chips">
+                <span class="chip"><svg class="icon"><use href="#i-chat"/></svg> Presupuesto por WhatsApp</span>
+                <span class="chip"><svg class="icon"><use href="#i-clock"/></svg> Lunes a Viernes de 9 a 18 hs</span>
+                <span class="chip"><svg class="icon"><use href="#i-pin"/></svg> Platón 5623, José C. Paz</span>
+            </div>
+        </div>
     </header>
 
-    <!-- Sección de Servicios de Reparación -->
-    <div class="container" id="servicios">
-        <h2>Nuestros <span>Servicios Técnicos</span></h2>
-        <div class="grid">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=600&auto=format&fit=crop" alt="PCs y Notebooks" class="card-img">
-                <div class="card-content">
-                    <h3>PCs y Notebooks</h3>
-                    <p>Formateo, optimización con discos SSD, cambios de pantalla, reparación de bisagras, limpieza profunda y cambio de pasta térmica.</p>
-                </div>
+    <!-- Servicios técnicos -->
+    <section id="servicios">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Nuestros <span>servicios técnicos</span></h2>
+                <p>Diagnóstico y reparación para tus equipos del día a día.</p>
             </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=600&auto=format&fit=crop" alt="Celulares y Tablets" class="card-img">
-                <div class="card-content">
-                    <h3>Celulares y Tablets</h3>
-                    <p>Cambio de módulos display originales, reparación de pines de carga, cambio de baterías y solución a fallas de software o bloqueos.</p>
-                </div>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-icon"><svg class="icon"><use href="#i-laptop"/></svg></div>
+                    <h3>PCs y notebooks</h3>
+                    <ul class="ticks">
+                        <li><svg class="icon"><use href="#i-check"/></svg> Formateo y optimización con discos SSD</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Cambio de pantalla y reparación de bisagras</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Limpieza profunda y cambio de pasta térmica</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <div class="card-icon"><svg class="icon"><use href="#i-phone"/></svg></div>
+                    <h3>Celulares y tablets</h3>
+                    <ul class="ticks">
+                        <li><svg class="icon"><use href="#i-check"/></svg> Cambio de módulos display originales</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Reparación de pines de carga y cambio de baterías</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Solución a fallas de software o bloqueos</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <div class="card-icon"><svg class="icon"><use href="#i-tv"/></svg></div>
+                    <h3>Electrónica, TVs y consolas</h3>
+                    <ul class="ticks">
+                        <li><svg class="icon"><use href="#i-check"/></svg> Diagnóstico avanzado en placa</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Reparación de fuentes de alimentación</li>
+                        <li><svg class="icon"><use href="#i-check"/></svg> Mantenimiento preventivo y optimización integral</li>
+                    </ul>
+                </article>
             </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop" alt="Electrónica, TVs y Consolas" class="card-img">
-                <div class="card-content">
-                    <h3>Electrónica, TVs y Consolas</h3>
-                    <p>Diagnóstico avanzado en placa, reparación de fuentes de alimentación, mantenimiento preventivo y optimización integral.</p>
+        </div>
+    </section>
+
+    <!-- Catálogo de insumos -->
+    <section class="alt" id="insumos">
+        <div class="wrap">
+            <div class="catalog">
+                <div>
+                    <h2>Insumos <span>informáticos</span></h2>
+                    <p>Mirá todo lo que tenemos en nuestro catálogo online, siempre actualizado. Si no encontrás lo que buscás, consultanos por WhatsApp.</p>
+                    <a href="https://catalogo.overclockjcp.com.ar/" class="btn btn-red" target="_blank" rel="noopener">Ver catálogo completo <svg class="icon"><use href="#i-out"/></svg></a>
+                </div>
+                <div class="cat-list">
+                    <div class="cat-item"><svg class="icon"><use href="#i-cpu"/></svg><div><b>Componentes de PC</b><small>Procesadores, memorias RAM, placas de video, discos SSD y fuentes</small></div></div>
+                    <div class="cat-item"><svg class="icon"><use href="#i-headset"/></svg><div><b>Periféricos y gaming</b><small>Teclados, mouse, auriculares y micrófonos</small></div></div>
+                    <div class="cat-item"><svg class="icon"><use href="#i-plug"/></svg><div><b>Accesorios y cables</b><small>Cargadores, cables HDMI, adaptadores y hubs USB</small></div></div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Sección de Venta de Insumos -->
-    <div class="container" id="insumos" style="padding-top: 0;">
-        <h2>Venta de <span>Insumos Informáticos</span></h2>
-        <div class="grid">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=600&auto=format&fit=crop" alt="Componentes de PC" class="card-img">
-                <div class="card-content">
-                    <h3>Componentes PC</h3>
-                    <p>Procesadores, memorias RAM, placas de video, discos de almacenamiento sólido NVMe y fuentes de alimentación certificados.</p>
-                </div>
+    <!-- Cómo trabajamos -->
+    <section id="como-trabajamos">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Cómo <span>trabajamos</span></h2>
+                <p>Un proceso simple, de la consulta al retiro.</p>
             </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=600&auto=format&fit=crop" alt="Periféricos y Gaming" class="card-img">
-                <div class="card-content">
-                    <h3>Periféricos & Gaming</h3>
-                    <p>Teclados mecánicos, mouse de alta precisión, auriculares gamer, alfombrillas y micrófonos para streaming o trabajo.</p>
+            <div class="steps">
+                <div class="step">
+                    <h3>Escribinos por WhatsApp</h3>
+                    <p>Contanos qué le pasa a tu equipo y te respondemos con un presupuesto estimado.</p>
                 </div>
-            </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1544652478-6653e09f18a2?q=80&w=600&auto=format&fit=crop" alt="Accesorios y Cables" class="card-img">
-                <div class="card-content">
-                    <h3>Accesorios y Cables</h3>
-                    <p>Cargadores originales y alternativos para notebooks, cables HDMI, adaptadores, hubs USB y elementos de conectividad.</p>
+                <div class="step">
+                    <h3>Traé tu equipo</h3>
+                    <p>Ingreso de equipos y retiros de lunes a viernes después de las 18:00 hs, en Platón 5623.</p>
+                </div>
+                <div class="step">
+                    <h3>Lo diagnosticamos y reparamos</h3>
+                    <p>Te avisamos cuando está listo. Pagás en efectivo, por transferencia o con Mercado Pago.</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Sección de Contacto WhatsApp -->
-    <div class="container" id="contacto-seccion">
-        <div class="contact-box">
-            <h2>¿Necesitás reparar tu equipo o cotizar un insumo?</h2>
-            <p style="color: var(--text-muted); margin-bottom: 1rem;">Escribinos directamente por WhatsApp y te respondemos a la brevedad con un presupuesto estimado.</p>
-            <a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" class="btn-whatsapp" target="_blank">
-                <i class="fa-brands fa-whatsapp" style="font-size: 1.4rem;"></i> Hablar por WhatsApp
-            </a>
-        </div>
-    </div>
-
-   <div id="featurable-695fe0f2-99d4-4e80-8214-7aadb38ba001" data-featurable-async data-location-code="es"></div><script src="https://cdn.featurable.com/widget/v2/embed.js" defer charset="UTF-8"></script>
-    
-    <!-- FOOTER CON ORDEN: MAPA -> DATOS -> PAGOS -->
-    <footer style="background-color: #121212; color: #ffffff; padding: 40px 5%; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; border-top: 1px solid #334155;">
-        <div style="max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; align-items: start;">
-            
-            <!-- Columna 1: Ubicación del Taller (Mapa) -->
-            <div>
-                <h3 style="color: #38bdf8; margin-bottom: 12px; font-size: 1.3rem;">Ubicación del Taller</h3>
-                <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
-                    <iframe 
-                        src="https://www.google.com/maps?q=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Provincia+de+Buenos+Aires&output=embed" 
-                        width="100%" 
-                        height="200" 
-                        style="border:0; display:block;" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-                </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Buenos+Aires" target="_blank" rel="noopener" style="display:inline-block; margin-top:10px; color:#38bdf8; text-decoration:none; font-size:0.95rem;"><i class="fas fa-location-arrow" style="margin-right:8px;"></i>Cómo llegar</a>
+    <!-- Opiniones de clientes -->
+    <section class="alt" id="opiniones">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Lo que dicen <span>nuestros clientes</span></h2>
             </div>
+            <div class="reviews">
+                <div id="featurable-695fe0f2-99d4-4e80-8214-7aadb38ba001" data-featurable-async data-location-code="es"></div>
+                <script src="https://cdn.featurable.com/widget/v2/embed.js" defer charset="UTF-8"></script>
+            </div>
+        </div>
+    </section>
 
-            <!-- Columna 2: Datos de Contacto, Horarios y Redes -->
-            <div>
-                <h3 style="color: #38bdf8; margin-bottom: 12px; font-size: 1.3rem;">Overclock JCP</h3>
-                <p style="margin: 8px 0; font-size: 0.95rem;"><i class="fas fa-map-marker-alt" style="color: #38bdf8; margin-right: 10px;"></i> Platón 5623, José C. Paz, Argentina</p>
-                <p style="margin: 8px 0; font-size: 0.95rem;">
-                    <i class="fab fa-whatsapp" style="color: #25D366; margin-right: 10px;"></i> 
-                    <a href="https://wa.me/5491135695978" target="_blank" style="color: #ffffff; text-decoration: none;">+54 9 11 3569-5978</a>
-                </p>
-                <p style="margin: 8px 0; font-size: 0.95rem;">
-                    <i class="fas fa-envelope" style="color: #38bdf8; margin-right: 10px;"></i> 
-                    <a href="mailto:ventas@overclockjcp.com.ar" style="color: #ffffff; text-decoration: none;">ventas@overclockjcp.com.ar</a>
-                </p>
-                <p style="margin: 8px 0; font-size: 0.95rem;"><i class="fas fa-clock" style="color: #38bdf8; margin-right: 10px;"></i> Lunes a Viernes: 9:00 a 18:00 hs</p>
-                <p style="margin: 8px 0; font-size: 0.85rem; color: #94a3b8;">Para ingreso de equipos y retiros: de Lunes a Viernes después de las 18:00 hs</p>
-                
-                <!-- Redes Sociales -->
-                <div style="margin-top: 20px; border-top: 1px solid #1e293b; padding-top: 15px;">
-                    <p style="margin-bottom: 10px; font-size: 0.9rem; color: #94a3b8; font-weight: 600;">Seguinos en:</p>
-                    <div style="display: flex; gap: 10px;">
+    <!-- Contacto -->
+    <section id="contacto">
+        <div class="wrap">
+            <div class="cta-box">
+                <h2>¿Necesitás reparar tu equipo o cotizar un insumo?</h2>
+                <p>Escribinos directamente por WhatsApp y te respondemos a la brevedad con un presupuesto estimado.</p>
+                <a href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" class="btn btn-wa" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Hablar por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Pie de página: ubicación, datos y medios de pago -->
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <h3>Ubicación del taller</h3>
+                    <div class="map">
+                        <iframe
+                            src="https://www.google.com/maps?q=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Provincia+de+Buenos+Aires&output=embed"
+                            title="Mapa: Overclock JCP, Platón 5623, José C. Paz"
+                            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <a class="link-way" href="https://www.google.com/maps/search/?api=1&query=Plat%C3%B3n+5623,+Jos%C3%A9+C.+Paz,+Buenos+Aires" target="_blank" rel="noopener"><svg class="icon"><use href="#i-nav"/></svg> Cómo llegar</a>
+                </div>
+
+                <div>
+                    <h3>Overclock JCP</h3>
+                    <ul class="info">
+                        <li><svg class="icon"><use href="#i-pin"/></svg><span>Platón 5623, José C. Paz, Buenos Aires</span></li>
+                        <li><svg class="icon"><use href="#i-chat"/></svg><a href="https://wa.me/5491135695978" target="_blank" rel="noopener">+54 9 11 3569-5978</a></li>
+                        <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:ventas@overclockjcp.com.ar">ventas@overclockjcp.com.ar</a></li>
+                        <li><svg class="icon"><use href="#i-clock"/></svg><span>Lunes a Viernes: 9:00 a 18:00 hs<small>Ingreso de equipos y retiros: lunes a viernes después de las 18:00 hs</small></span></li>
+                    </ul>
+                    <div class="social">
                         <!-- Instagram: agregar acá el enlace real cuando exista el usuario -->
-                        <a href="https://facebook.com/overjcp" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="Facebook">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="https://wa.me/5491135695978" target="_blank" style="background: #1e293b; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none;" title="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
+                        <a href="https://facebook.com/overjcp" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+                        <a href="https://wa.me/5491135695978" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
                     </div>
                 </div>
-            </div>
 
-            <!-- Columna 3: Métodos de Pago -->
-            <div>
-                <h3 style="color: #38bdf8; margin-bottom: 12px; font-size: 1.3rem;">Medios de Pago</h3>
-                <p style="margin: 8px 0; font-size: 0.95rem; color: #94a3b8;">Aceptamos diferentes formas de pago para tu comodidad en el taller:</p>
-                
-                <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 15px;">
-                    <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
-                        <i class="fas fa-money-bill-wave" style="color: #22c55e; font-size: 1.2rem; width: 25px;"></i> Efectivo
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
-                        <i class="fas fa-exchange-alt" style="color: #38bdf8; font-size: 1.2rem; width: 25px;"></i> Transferencia Bancaria / CBU
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
-                        <i class="fas fa-wallet" style="color: #009ee3; font-size: 1.2rem; width: 25px;"></i> Mercado Pago (QR / Dinero en cuenta)
-                    </div>
+                <div>
+                    <h3>Medios de pago</h3>
+                    <ul class="pay">
+                        <li><svg class="icon"><use href="#i-cash"/></svg> Efectivo</li>
+                        <li><svg class="icon"><use href="#i-swap"/></svg> Transferencia bancaria / CBU</li>
+                        <li><svg class="icon"><use href="#i-wallet"/></svg> Mercado Pago (QR / dinero en cuenta)</li>
+                    </ul>
                 </div>
             </div>
-
-        </div>
-        
-        <!-- Copyright abajo del todo -->
-        <div style="text-align: center; margin-top: 30px; border-top: 1px solid #222; padding-top: 15px; font-size: 0.85rem; color: #94a3b8;">
-            &copy; 2026 Overclock JCP. Todos los derechos reservados.
+            <div class="copy">&copy; 2026 Overclock JCP. Todos los derechos reservados.</div>
         </div>
     </footer>
+
+    <a class="wa-float" href="https://wa.me/5491135695978?text=Hola,%20necesito%20consultar%20por%20un%20servicio%20t%C3%A9cnico%20en%20Overclock%20JCP" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" title="Escribinos por WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
 
 </body>
 </html>

@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/insumos", "destination": "https://catalogo.overclockjcp.com.ar/", "permanent": true },
+    { "source": "/insumos.html", "destination": "https://catalogo.overclockjcp.com.ar/", "permanent": true }
+  ]
+}
