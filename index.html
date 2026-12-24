@@ -113,6 +113,9 @@
         .card-icon { width: 54px; height: 54px; border-radius: 12px; background: rgba(255, 75, 87, 0.12); color: var(--red); display: flex; align-items: center; justify-content: center; margin-bottom: 1.1rem; }
         .card-icon .icon { width: 28px; height: 28px; }
         .card h3 { font-size: 1.2rem; margin-bottom: 0.9rem; }
+        .card { display: flex; flex-direction: column; }
+        .card .ticks { flex-grow: 1; }
+        .card-cta { margin-top: 1.4rem; align-self: flex-start; }
         .ticks { list-style: none; display: grid; gap: 0.5rem; }
         .ticks li { display: flex; gap: 0.6rem; color: var(--muted); font-size: 0.95rem; }
         .ticks .icon { color: var(--wa); width: 1.1em; height: 1.1em; margin-top: 0.28em; }
@@ -267,6 +270,7 @@
                         <li><svg class="icon"><use href="#i-check"/></svg> Cambio de pantalla y reparación de bisagras</li>
                         <li><svg class="icon"><use href="#i-check"/></svg> Limpieza profunda y cambio de pasta térmica</li>
                     </ul>
+                                    <a href="https://wa.me/5491135695978?text=Hola%2C%20quiero%20consultar%20por%20la%20reparaci%C3%B3n%20de%20una%20PC%20o%20notebook%20en%20Overclock%20JCP." class="btn btn-wa btn-sm card-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Consultar por WhatsApp</a>
                 </article>
                 <article class="card">
                     <div class="card-icon"><svg class="icon"><use href="#i-phone"/></svg></div>
@@ -276,6 +280,7 @@
                         <li><svg class="icon"><use href="#i-check"/></svg> Reparación de pines de carga y cambio de baterías</li>
                         <li><svg class="icon"><use href="#i-check"/></svg> Solución a fallas de software o bloqueos</li>
                     </ul>
+                                    <a href="https://wa.me/5491135695978?text=Hola%2C%20quiero%20consultar%20por%20la%20reparaci%C3%B3n%20de%20un%20celular%20o%20tablet%20en%20Overclock%20JCP." class="btn btn-wa btn-sm card-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Consultar por WhatsApp</a>
                 </article>
                 <article class="card">
                     <div class="card-icon"><svg class="icon"><use href="#i-tv"/></svg></div>
@@ -285,6 +290,7 @@
                         <li><svg class="icon"><use href="#i-check"/></svg> Reparación de fuentes de alimentación</li>
                         <li><svg class="icon"><use href="#i-check"/></svg> Mantenimiento preventivo y optimización integral</li>
                     </ul>
+                                    <a href="https://wa.me/5491135695978?text=Hola%2C%20quiero%20consultar%20por%20la%20reparaci%C3%B3n%20de%20una%20TV%2C%20consola%20o%20equipo%20electr%C3%B3nico%20en%20Overclock%20JCP." class="btn btn-wa btn-sm card-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Consultar por WhatsApp</a>
                 </article>
             </div>
         </div>
@@ -297,7 +303,10 @@
                 <div>
                     <h2>Insumos <span>informáticos</span></h2>
                     <p>Mirá todo lo que tenemos en nuestro catálogo online, siempre actualizado. Si no encontrás lo que buscás, consultanos por WhatsApp.</p>
-                    <a href="https://catalogo.overclockjcp.com.ar/" class="btn btn-red" target="_blank" rel="noopener">Ver catálogo completo <svg class="icon"><use href="#i-out"/></svg></a>
+                    <div class="hero-actions" style="justify-content:flex-start">
+                        <a href="https://catalogo.overclockjcp.com.ar/" class="btn btn-red" target="_blank" rel="noopener">Ver catálogo completo <svg class="icon"><use href="#i-out"/></svg></a>
+                        <a href="https://wa.me/5491135695978?text=Hola%2C%20quiero%20consultar%20por%20un%20insumo%20inform%C3%A1tico%20en%20Overclock%20JCP." class="btn btn-ghost" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg> Consultar un insumo</a>
+                    </div>
                 </div>
                 <div class="cat-list">
                     <div class="cat-item"><svg class="icon"><use href="#i-cpu"/></svg><div><b>Componentes de PC</b><small>Procesadores, memorias RAM, placas de video, discos SSD y fuentes</small></div></div>
